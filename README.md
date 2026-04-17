@@ -1,4 +1,4 @@
-# Gerador de GIFs de Letras
+# LetraScript
 
 Este projeto contém um script simples em Python para automatizar a criação de GIFs animados a partir de sequências de imagens PNG.
 
